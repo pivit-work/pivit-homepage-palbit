@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>얼리 액세스 신청 — Palbit</title>
+<!-- 2026-12-16 PW-3962: 메일 앱(mailto)을 열던 «준비 중» 안내를 걷고 앱 신청서로 바로 넘긴다.
+     쿼리(from · utm_* · code)는 그대로 옮기고, from 이 없으면 from=direct.
+     정본: pivit-specs 7. Homepage/screen-homepage-early-access-apply.policy.md v1.6 §5 · spec-beta-program.md v1.30 D22 -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://app.pivit.work/early-access">
+<meta http-equiv="refresh" content="0; url=https://app.pivit.work/early-access?from=direct">
+<script>
+  (function () {
+    var q = new URLSearchParams(location.search);
+    if (!q.get('from')) q.set('from', 'direct');
+    location.replace('https://app.pivit.work/early-access?' + q.toString());
+  })();
+</script>
+</head>
+<body>
+<p><a href="https://app.pivit.work/early-access?from=direct">얼리 액세스 신청 화면으로 이동합니다</a></p>
+</body>
+</html>
